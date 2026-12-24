@@ -2,6 +2,8 @@
 
 Bu Chrome eklentisi, web sitelerinin Kullanım Koşulları (ToS) ve Gizlilik Politikası metinlerini yapay zeka ile analiz ederek, kullanıcı aleyhine olan maddeleri (veri satışı, hukuki hak feragatleri vb.) tespit eder ve sade bir Türkçe ile raporlar.
 
+🎬 **Demo videosu (72 sn):** [`docs/demo.mp4`](docs/demo.mp4): eklentinin bir çerez politikası sayfasını analiz etmesi ve Cypress testinin koşusu. GitHub sayfasında açılmazsa "View raw" ile tarayıcıda oynatılabilir.
+
 > ⚠️ **Hukuki Uyarı:** Bu uygulama **hukuki tavsiye vermez**. Yapay zeka hatalı sonuçlar üretebilir. Bu uyarı eklentinin arayüzünde (popup) de her zaman görünür durumdadır.
 
 ## 🏗️ Sistem Mimarisi ve Kararlar
